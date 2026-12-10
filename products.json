@@ -1,0 +1,50 @@
+{
+  "config": {
+    "storeName": "مُنجز | Monjez",
+    "storeTagline": "منتجات رقمية احترافية — تسليم فوري",
+    "whatsapp": "249115169965",
+    "currency": {
+      "code": "SDG",
+      "symbol": "ج.س",
+      "locale": "ar-SD"
+    },
+    "siteUrl": "https://USERNAME.github.io/monjez/",
+    "ogImage": "https://USERNAME.github.io/monjez/assets/og-cover.png",
+    "paymentNote": "الدفع عبر تحويل بنكي أو محفظة إلكترونية — التفاصيل عبر واتساب",
+    "supportNote": "للاستفسار والدعم تواصل معنا عبر واتساب في أي وقت"
+  },
+
+  "categories": [
+    { "id": "cv", "label": "سير ذاتية" },
+    { "id": "templates", "label": "قوالب مواقع" },
+    { "id": "design", "label": "تصاميم" },
+    { "id": "tools", "label": "أدوات" }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "title": "قالب موقع لعيادة أسنان — جاهز للنشر",
+      "category": "templates",
+      "desc": "صفحة هبوط احترافية كاملة لعيادة أسنان، بالعربية وبتصميم طبي أنيق. تشمل: خط عربي احترافي، أزرار حجز واتساب، تصميم متجاوب، ودليل استخدام مفصّل. جاهزة للنشر خلال 10 دقائق.",
+      "price": 25000,
+      "rating": 5.0,
+      "reviews": 1,
+      "tags": ["عيادة", "أسنان", "طبي", "clinic", "dental", "html", "قالب موقع"],
+      "badges": { "new": true, "featured": true },
+      "image": "image/dental-clinic.jpg" 
+    }, 
+    {
+  "id": 2,
+  "title": "قالب موقع لمشروع عقاري — جاهز للنشر",
+  "category": "templates",
+  "desc": "صفحة هبوط فاخرة لعرض المشاريع السكنية والعقارية. تصميم عصري، نموذج حجز يرسل البيانات مباشرة إلى واتساب، متجاوب بالكامل، وجاهز للنشر.",
+  "price": 25000,
+  "rating": 5.0,
+  "reviews": 1,
+  "tags": ["عقارات", "شقق", "real estate", "عقاري", "html", "قالب موقع"],
+  "badges": { "new": true, "featured": true },
+  "image": "image/real-estate.jpg"
+}
+  ]
+}
